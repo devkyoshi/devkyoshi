@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="Code portrait of Ashan Tharindu, Senior Lead Backend Developer at Ethronix Labs" width="100%">
+  <img src="./banner.svg" alt="Code portrait of Ashan Tharindu, Senior Lead Developer at Ethronix Labs" width="100%">
 </p>
 
 <p align="center">
@@ -17,12 +17,6 @@ frontend:  [React, Vite]
 interests: [machine learning, agentic AI, software quality]
 ```
 
-#### `> ls ~/projects`
-
-- 🪐 **Orbit**: multi-tenant platform for project management, business analysis and team chat
-- 📚 **Kova**: learning platform for Sri Lankan students from Grade 1 to A/L, and the teachers who tutor them
-- ⚛️ **NEXAR**: intelligent quantum-classical workload orchestration platform
-- 🧙 [**mc-mythweave**](https://github.com/devkyoshi/mc-mythweave): Fabric mod for raising magical creatures
 
 #### `> git log --graph`
 
