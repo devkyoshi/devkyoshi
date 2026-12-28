@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="Ashan Tharindu, Senior Lead Backend Developer at Ethronix Labs" width="100%">
+  <img src="./banner.svg" alt="Code portrait of Ashan Tharindu, Senior Lead Backend Developer at Ethronix Labs" width="100%">
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
   <a href="mailto:hgp.ashi.dev@gmail.com"><code>email</code></a>
 </p>
 
-### `> stack.yml`
+#### `> stack.yml`
 
 ```yaml
 languages: [TypeScript, Go, Java, Python]
@@ -17,17 +17,18 @@ frontend:  [React, Vite]
 interests: [machine learning, agentic AI, software quality]
 ```
 
-### `> ls ~/projects`
+#### `> ls ~/projects`
 
-- 🍔 [**easy-bites**](https://github.com/devkyoshi/easy-bites): food delivery app with Spring Boot and React
-- ⚡ [**zap-ev**](https://github.com/devkyoshi/zap-ev): EV charging station booking system
+- 🪐 **Orbit**: multi-tenant platform for project management, business analysis and team chat
+- 📚 **Kova**: learning platform for Sri Lankan students from Grade 1 to A/L, and the teachers who tutor them
+- ⚛️ **NEXAR**: intelligent quantum-classical workload orchestration platform
 - 🧙 [**mc-mythweave**](https://github.com/devkyoshi/mc-mythweave): Fabric mod for raising magical creatures
-- ✍️ [**handwriting-predict-ml**](https://github.com/devkyoshi/handwriting-predict-ml): handwriting prediction with machine learning
-- 💧 [**aquaGuard**](https://github.com/Silverviles/aquaGuard): university mobile app project
 
-### `> git log --graph`
+#### `> git log --graph`
 
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devkyoshi/devkyoshi/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/devkyoshi/devkyoshi/output/snake.svg" alt="Snake eating my contribution graph" width="100%">
+  <img src="https://raw.githubusercontent.com/devkyoshi/devkyoshi/output/snake.svg" alt="Snake eating my contribution graph" width="70%">
 </picture>
+</p>
