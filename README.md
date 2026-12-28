@@ -2,22 +2,6 @@
   <img src="./banner.svg" alt="Code portrait of Ashan Tharindu, Senior Lead Developer at Ethronix Labs" width="100%">
 </p>
 
-<p align="center">
-  <a href="https://linkedin.com/in/ashan-tharindu"><code>linkedin</code></a> &nbsp;·&nbsp;
-  <a href="mailto:hgp.ashi.dev@gmail.com"><code>email</code></a>
-</p>
-
-#### `> stack.yml`
-
-```yaml
-languages: [TypeScript, Go, Java, Python]
-backend:   [Node.js, Fastify, Gin, Spring Boot, FastAPI]
-data:      [PostgreSQL, Redis, BullMQ]
-frontend:  [React, Vite]
-interests: [machine learning, agentic AI, software quality]
-```
-
-
 #### `> git log --graph`
 
 <p align="center">
